@@ -21,8 +21,8 @@ EXIT_REJECTED = 1
 EXIT_FAILED = 2
 
 # The names of the two files. The workflow publishes and uploads them under these names.
-PRECURSOR_FILE = "precursors_unnormalized.tsv"
-PROTEIN_FILE = "proteins_unnormalized.tsv"
+PRECURSOR_FILE = "skyline_precursors_unnormalized.tsv"
+PROTEIN_FILE = "skyline_proteins_unnormalized.tsv"
 
 
 class _CallError(Exception):

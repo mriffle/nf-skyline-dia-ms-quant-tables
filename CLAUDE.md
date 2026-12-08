@@ -7,8 +7,8 @@ Guidance for Claude Code when working in this repository.
 The quantity table writer of the `nf-skyline-dia-ms` workflow: a dependency-free Python
 package, published as a container image, that the workflow runs once near the end of every
 run that makes a Skyline document (process `WRITE_QUANT_TABLES`). It reads one Skyline
-precursor report per document and writes `precursors_unnormalized.tsv` and
-`proteins_unnormalized.tsv`, each with one column per replicate. `README.md` is the
+precursor report per document and writes `skyline_precursors_unnormalized.tsv` and
+`skyline_proteins_unnormalized.tsv`, each with one column per replicate. `README.md` is the
 reference for its behaviour; read it first.
 
 It sits in an umbrella directory beside the workflow (`../nf-skyline-dia-ms`), its config

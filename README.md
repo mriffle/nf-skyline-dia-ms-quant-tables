@@ -9,11 +9,15 @@ them. The result is two tab-separated files, with one column per replicate of th
 
 | File | One row per | Cell |
 |---|---|---|
-| `precursors_unnormalized.tsv` | protein and precursor (modified sequence and charge) | Skyline's total fragment area of the precursor in the replicate |
-| `proteins_unnormalized.tsv` | protein | the sum of the areas of the protein's precursors in the replicate |
+| `skyline_precursors_unnormalized.tsv` | protein and precursor (modified sequence and charge) | Skyline's total fragment area of the precursor in the replicate |
+| `skyline_proteins_unnormalized.tsv` | protein | the sum of the areas of the protein's precursors in the replicate |
 
 The values are not normalized, not imputed and not filtered. They are the numbers in the
 Skyline document.
+
+The file names start with `skyline_` because the quantities are Skyline's. Tables of the
+same kind from another program, should the workflow write them, would stand beside these
+under their own prefix.
 
 It is a Python package with no dependencies, published as the container image
 `quay.io/protio/nf-skyline-dia-ms-quant-tables`.

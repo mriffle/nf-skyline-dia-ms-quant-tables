@@ -60,7 +60,7 @@ def test_runs_as_a_user_the_image_has_never_heard_of(image):
         "printf 'ProteinName\\tModifiedSequence\\tPrecursorCharge\\tReplicateName\\t"
         "TotalAreaFragment\\r\\nP1\\tAAK\\t2\\trep1\\t3\\r\\n' > r.tsv && "
         "quant-tables --report r.tsv --output-dir out && "
-        "cat out/proteins_unnormalized.tsv"
+        "cat out/skyline_proteins_unnormalized.tsv"
     )
     done = in_image(image, "bash", "-c", script, user="12345:54321")
     assert done.returncode == 0, done.stderr
