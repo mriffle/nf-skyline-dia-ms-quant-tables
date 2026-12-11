@@ -2,7 +2,8 @@
 
 `tests/data/skyline_export.report.tsv` is the first 300 lines of the report that
 SkylineCmd exported in a real run of the workflow (2026-12-08, public CPTAC data) with
-`resources/quant_tables.skyr`. If Skyline or the template changes what the columns are
+its report definition (then the file `resources/quant_tables.skyr`, now written by the step
+`SKYLINE_EXPORT_QUANT_REPORT` itself). If Skyline or the definition changes what the columns are
 called, replace the file from a new run; these tests then say what the program makes of it.
 """
 

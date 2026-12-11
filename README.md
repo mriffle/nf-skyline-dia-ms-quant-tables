@@ -83,8 +83,8 @@ any order, and other columns are ignored.
 | `ProteinName`, `ModifiedSequence`, `PrecursorCharge`, `ReplicateName`, `TotalAreaFragment` | required |
 | `ProteinAccession`, `ProteinGene` | optional; the table columns are empty without them |
 
-The workflow's template for it is `resources/quant_tables.skyr` in the workflow
-repository.
+The workflow's report definition for it is in the script of `SKYLINE_EXPORT_QUANT_REPORT`
+(`modules/quant_tables.nf` in the workflow repository).
 
 ### What stops it (exit status 1)
 

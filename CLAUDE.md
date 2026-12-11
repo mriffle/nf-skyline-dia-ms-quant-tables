@@ -27,7 +27,8 @@ change (the process is in the workflow's `modules/quant_tables.nf`):
 - the command line: `--report` (repeatable) and `--output-dir`;
 - the exit status: 0 written, 1 a report cannot be used, 2 the call failed;
 - the names of the two files;
-- the columns of the report: the workflow's `resources/quant_tables.skyr` must export what
+- the columns of the report: the report definition that the workflow's
+  `SKYLINE_EXPORT_QUANT_REPORT` writes (`modules/quant_tables.nf`) must export what
   `src/quant_tables/report.py` requires, under Skyline's invariant names.
 
 The two files are also what users read and what is uploaded to PanoramaWeb. Their names,
